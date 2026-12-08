@@ -38,7 +38,7 @@ cache:
   sizeLimit: 64Mi
 
 # From the 8 December 2026 review (cluster-docs O1209): request the settled minimum (median of
-# daily lows), limit the peak plus a fifth; figures in cluster-docs docs/reports/resources-2026-12-08.md.
+# daily lows), limit twice the peak (O1210); figures in cluster-docs docs/reports/resources-2026-12-08.md.
 resources:
   requests: {cpu: 5m, memory: 32Mi}
-  limits: {cpu: 60m, memory: 48Mi}
+  limits: {cpu: 100m, memory: 80Mi}
