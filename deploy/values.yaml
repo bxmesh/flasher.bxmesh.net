@@ -37,9 +37,8 @@ clientIpHeader: CF-Connecting-IP
 cache:
   sizeLimit: 64Mi
 
-# Memory request from its use over the 7 days to 24 November 2026: max 37 MiB, plus a fifth.
-# Memory from 3 December 2026 (the owner): the request at its average working set, the limit at its
-# peak plus a fifth (figures in the pull request).
+# From the 8 December 2026 review (cluster-docs O1202): request the settled minimum (median of
+# daily lows), limit the peak plus a fifth; figures in cluster-docs docs/reports/resources-2026-12-08.md.
 resources:
-  requests: {cpu: 10m, memory: 32Mi}
-  limits: {cpu: 500m, memory: 48Mi}
+  requests: {cpu: 5m, memory: 32Mi}
+  limits: {cpu: 60m, memory: 48Mi}
