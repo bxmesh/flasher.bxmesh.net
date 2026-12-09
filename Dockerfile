@@ -3,7 +3,7 @@
 #
 # Python 3.15.2 on Debian 13, read from Docker Hub on 10 November 2026 (the tag rebuilt on 7
 # November).
-FROM docker.io/library/python:3.15.2-slim-trixie@sha256:65a65fc7b30b06cb6df4930fd4650697cb23f4c2698ab81fc87e4b031bc36928
+FROM docker.io/library/python:3.15.2-slim-trixie@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 \
     FLASHER_HOST=0.0.0.0 FLASHER_PORT=8080 \
