@@ -37,8 +37,5 @@ clientIpHeader: CF-Connecting-IP
 cache:
   sizeLimit: 64Mi
 
-# From the 8 December 2026 review (cluster-docs O1209): request the settled minimum (median of
-# daily lows), limit twice the peak (O1210); figures in cluster-docs docs/reports/resources-2026-12-08.md.
-resources:
-  requests: {cpu: 5m, memory: 32Mi}
-  limits: {cpu: 100m, memory: 80Mi}
+# The container's CPU and memory requests and limits are in resources.yaml (cluster-docs
+# docs/resources-weekly-review.md), read by Argo CD after this file.

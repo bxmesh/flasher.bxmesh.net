@@ -1,0 +1,11 @@
+# Every container's CPU and memory requests and limits, and nothing else: a second values file,
+# read by Argo CD after values.yaml (cluster-docs docs/resources-weekly-review.md, "Where the
+# figures live"). Written by the weekly resources review. The `# review:` line above each block
+# names the container it is for, as <namespace>/<workload>/<container>.
+# Figures: request the settled minimum (median of daily lows), limit twice the peak (O1209,
+# O1210); the latest review's are in cluster-docs docs/reports/.
+
+# review: dmz-flasher/flasher/flasher
+resources:
+  requests: {cpu: 5m, memory: 32Mi}
+  limits: {cpu: 100m, memory: 80Mi}
