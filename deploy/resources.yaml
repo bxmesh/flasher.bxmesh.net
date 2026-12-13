@@ -8,4 +8,4 @@
 # review: dmz-flasher/flasher/flasher
 resources:
   requests: {cpu: 5m, memory: 32Mi}
-  limits: {cpu: 100m, memory: 80Mi}
+  limits: {cpu: 120m, memory: 80Mi}
